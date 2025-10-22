@@ -8,4 +8,5 @@
 	header('Location: '.$uri.'/dashboard/');
 	exit;
 ?>
+ian gabriel	
 Something is wrong with the XAMPP installation :-(
